@@ -21,11 +21,17 @@ Na het benoemen van deze informatie, ging ik de items classificeren. Dit deed ik
 
 
 ## 3. Ideeën/concepten genereren en schetsen door middel van divigeren
+Nadat ik mijn informatie had geclassificeerd, ging ik daaruit concepten bedenken hoe ik mijn proces kon uiten. Hoe heb ik dit ervaren? Was het een reis? Een sport? Gewapend conflict? ik kwam op een aantal concepten uit waarvan ik drie zal benoemen.
 
+Het eerste idee was een zeereis waarbij iedere sprint een ander vaartuig representeert. Tevens afhankelijk van de groepsgrootte. Zo is een individuele opdracht een eenmansvoertuig en een groepsopdracht een groter vaartuig. Het tweede idee was een stoofpot waarbij ik ingrediënten toevoeg om het resultaat eigen te maken. De uitdaging hiervan waren groepsopdrachten waar mensen een eigen in breng geven en de stoofpot dreigen te laten mislukken. Tot slot was mijn laatste kandidaat een kernreactor waarin ik de balans probeer te vinden in vermogen/resulaat leveren en het voorkomen dat ik een meltdown kreeg. 
+
+<img width="540" alt="Schermafbeelding 2022-11-30 om 11 33 19" src="https://user-images.githubusercontent.com/89298385/204773475-65f1ae13-42d8-42a3-aeb6-8c2088bf0ace.png">
+
+<img width="540" alt="Schermafbeelding 2022-11-30 om 11 33 34" src="https://user-images.githubusercontent.com/89298385/204773515-04f2d2a7-66a9-480a-9434-a5bbd07e67b8.png">
 
 
 ## 4. Het beste idee/concept kiezen en uitwerken door middel van convergeren
-
+Ik koos tot slot voor het eerste concept, het zeereis concept, en paste de typografie toe met een kalligrafische titel, een outline subtitel en regular platte tekst. Ook paste ik banners toe die ik uit het voorgeschotelde college daarover om de titel nog meer eruit te laten spatten. 
 
 <img width="1080" alt="Schermafbeelding 2022-11-30 om 11 20 11" src="https://user-images.githubusercontent.com/89298385/204770595-b618e315-671d-473b-ba96-4fe5bfda7905.png">
 
